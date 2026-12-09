@@ -1,20 +1,20 @@
 {
-  "name": "misaki",
-  "package": "misaki",
-  "version": "1.0.0",
-  "title": "مكتبة misaki — مكتبة misaki للغة APL للغة APL",
-  "description": "مكتبة misaki للغة APL. كلمات عربية للغة APL تلف حزمة misaki.",
-  "entry": "misaki_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "misaki"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "misaki"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-misaki"
+ "name": "misaki",
+ "package": "misaki",
+ "version": "1.0.0",
+ "title": "مكتبة misaki للغة APL",
+ "description": "مكتبة misaki للغة APL. كلمات عربية للغة APL تلف حزمة misaki.",
+ "entry": "misaki_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "misaki"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "misaki"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-misaki"
 }
